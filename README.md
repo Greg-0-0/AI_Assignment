@@ -1,7 +1,7 @@
 # Ambient Intelligence - Assignment 1: Ontology of a library
 
 ## Students/IDs
-Canella Simone - xxxxxxxx | Isaia Samuele - xxxxxxxx | Daneri Gregorio - 5658523
+Canella Simone - 4660987 | Isaia Samuele - 5640504 | Daneri Gregorio - 5658523
 
 ## Environment
 The environment described is a library with four possible types of areas:
